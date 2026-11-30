@@ -62,10 +62,11 @@ DATA_DIR = r"/Users/yourname/Documents/CBB Analytics Data"
 
 ## 4. Install packages
 
+Use Python 3.12. From the repo folder:
 ```
-pip install pandas nbstripout
+pip install -r requirements-archetypes.txt
 ```
-(On Mac you may need `pip3`.)
+(On Mac you may need `pip3`.) This installs everything the model, the data pipeline and `run.py` need, including `nbstripout`.
 
 ## 5. Check that everything works
 

@@ -84,3 +84,8 @@ This runs the 11-role notebook from top to bottom (a few minutes) and writes:
 - `local_outputs/pooled_archetypes/01_player_archetypes_eda_executed.ipynb`: the notebook with all of its outputs
 
 `local_outputs/` is gitignored because the results are derived from licensed data.
+
+## 5. AI Use
+AI and human contributions
+
+The research question, data pull, 11-role model design (roles, anchor players, film review, feature groups and tuning), and all final analysis decisions are our group's work. We used Claude (Anthropic) to help merge branches into main, make our data pipeline scripts safe to publish, and write run.py, this README, and scripts for the report's stability and feasibility checks. We reviewed and tested all AI-written code on our data before using it. Details, including the prompts we used and how each piece was tested, are in AI_USE.md.
